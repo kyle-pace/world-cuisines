@@ -18,8 +18,8 @@ import { fileURLToPath } from 'node:url';
 import { load, match } from './kitchen-catalog/catalog.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-export const RECIPE_INDEX = 'https://findish.now/index.json';
-export const recipesUrl = (id) => `https://findish.now/?with=${encodeURIComponent(id)}`;
+export const RECIPE_INDEX = 'https://recipeaha.com/index.json';
+export const recipesUrl = (id) => `https://recipeaha.com/?with=${encodeURIComponent(id)}`;
 
 /** Wikipedia titles carry disambiguation in parentheses ("Maida (flour)"); the matcher wants the name. */
 const plain = (name) => String(name).replace(/\s*\([^)]*\)/g, '').trim();

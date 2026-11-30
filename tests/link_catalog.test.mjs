@@ -60,5 +60,5 @@ test('recipe counts come from the real index and ignore junk rows', () => {
 });
 
 test('recipe links point at finDish with the catalog id', () => {
-  assert.equal(recipesUrl('palm-sugar'), 'https://findish.now/?with=palm-sugar');
+  assert.equal(recipesUrl('palm-sugar'), 'https://recipeaha.com/?with=palm-sugar');
 });

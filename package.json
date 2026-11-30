@@ -2,7 +2,7 @@
   "name": "world-cuisine",
   "private": true,
   "type": "module",
-  "description": "World cuisine: the data and explorer behind finDish's Explore section (findish.now/explore/). kylepace.dev/world-cuisine/ forwards there.",
+  "description": "World cuisine: the data and explorer behind finDish's Explore section (recipeaha.com/explore/). kylepace.dev/world-cuisine/ forwards there.",
   "scripts": {
     "web": "node scripts/build_web.mjs",
     "link": "node scripts/link_catalog.mjs",

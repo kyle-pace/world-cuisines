@@ -43,7 +43,7 @@ const recipesAction = (i) => {
   const l = catalogLinks[i.id];
   if (!l || !(l.recipes > 0)) return [];
   const what = l.name.toLowerCase();
-  return [{ kind: "recipes", id: l.id, url: "https://findish.now/?with=" + encodeURIComponent(l.id),
+  return [{ kind: "recipes", id: l.id, url: "https://recipeaha.com/?with=" + encodeURIComponent(l.id),
     label: `${l.recipes.toLocaleString("en-US")} ${l.recipes === 1 ? "recipe" : "recipes"} with ${what}` }];
 };
 

@@ -1,9 +1,9 @@
 // Where an old kylepace.dev/world-cuisine/ address lives on finDish.
-// World cuisine became finDish's Explore section on 2026-11-26 (findish.now/explore/).
+// World cuisine became finDish's Explore section on 2026-11-26 (recipeaha.com/explore/).
 // Almost every address keeps its shape; the few that don't are listed here.
 // Tests: tests/forward.test.mjs.
 
-export const NEW_HOME = 'https://findish.now/explore/';
+export const NEW_HOME = 'https://recipeaha.com/explore/';
 
 // Pages that didn't move as themselves. finDish has no separate About or
 // How it's built page for Explore: /explore/ carries the credits.
