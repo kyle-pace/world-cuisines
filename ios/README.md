@@ -15,7 +15,8 @@ opened work offline.
 
 ## Build and install
 
-Needs Xcode, XcodeGen (`brew install xcodegen`) and KitchenUI checked out next to this
+Runs on the Mac mini, never the laptop (the install script refuses to run there), with the iPhone
+paired to the mini over Wi-Fi. Needs Xcode, XcodeGen (`brew install xcodegen`) and KitchenUI checked out next to this
 repo (`../../KitchenUI` from here).
 
     ios/install-on-iphone.sh            # "Cuisines Dev" on every linked iPhone, then open it

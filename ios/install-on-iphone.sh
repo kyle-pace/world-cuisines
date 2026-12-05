@@ -7,6 +7,9 @@
 # choose. An iOS beta on the phone needs the matching Xcode beta. Needs KitchenUI next to this
 # repo (../../KitchenUI from here).
 set -e
+# Builds run on the Mac mini, never the laptop. A device has to be paired with the mini over Wi-Fi
+# (Xcode's Devices window).
+case "$(hostname)" in *[Ll]aptop*) echo "Run this on the Mac mini, not the laptop."; exit 1 ;; esac
 cd "$(dirname "$0")"
 OPEN=yes
 [ "$1" = "--no-open" ] && OPEN=no
