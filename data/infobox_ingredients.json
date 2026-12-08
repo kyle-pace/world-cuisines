@@ -552,6 +552,10 @@
 "Butter",
 "Cocoa powder"
 ],
+"Brik": [
+"Egg (food)",
+"Pastry"
+],
 "Brioche": [
 "Flour",
 "Egg (food)",
@@ -562,6 +566,12 @@
 ],
 "Brodetto alla vastese": [
 "Fish as food"
+],
+"Brongkos": [
+"Black-eyed pea",
+"Palm sugar",
+"Coconut milk",
+"Egg (food)"
 ],
 "Brown Betty (dessert)": [
 "Bread crumbs",
@@ -687,6 +697,12 @@
 ],
 "Cabinet pudding": [
 "Sponge cake"
+],
+"Cachopo (dish)": [
+"Veal",
+"Cheese",
+"Ham",
+"Bread crumbs"
 ],
 "Cacio e pepe": [
 "Spaghetti alla chitarra",
@@ -2597,6 +2613,9 @@
 "Potato",
 "Leek"
 ],
+"Lontong": [
+"Banana leaf"
+],
 "Lort cha": [
 "Silver needle noodles",
 "Garlic",
@@ -2736,6 +2755,10 @@
 "Mee siput": [
 "Wheat flour",
 "Cooking oil"
+],
+"Mee tauhu": [
+"Taucu",
+"Tofu"
 ],
 "Meghli": [
 "Rice flour",
@@ -3398,6 +3421,13 @@
 "Vegetable",
 "Dried fruit"
 ],
+"Pilpelchuma": [
+"Capsicum",
+"Garlic",
+"Olive oil",
+"Spice",
+"Salt"
+],
 "Pincho": [
 "Bread"
 ],
@@ -3572,6 +3602,18 @@
 "Pukjai": [
 "Fermented soybean paste",
 "Doenjang"
+],
+"Pumpkin pie": [
+"Shortcrust pastry",
+"Pumpkin",
+"Egg (food)",
+"Condensed milk",
+"Sugar",
+"Cinnamon",
+"Ginger",
+"Nutmeg",
+"Clove",
+"Allspice"
 ],
 "Pyongyang Raengmyon": [
 "Noodle",
@@ -4215,7 +4257,7 @@
 ],
 "Spaghetti and meatballs": [
 "Spaghetti",
-"Tomato",
+"Tomato sauce",
 "Meatball"
 ],
 "Spaghettieis": [
