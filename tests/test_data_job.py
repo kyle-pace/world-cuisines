@@ -144,3 +144,31 @@ class CheckData(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HandDishes(unittest.TestCase):
+    """add_dishes in data/food_overrides.json: well-known dishes Wikidata doesn't tie to a cuisine."""
+
+    def setUp(self):
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import fetch_dishes
+        self.hand_dishes = fetch_dishes.hand_dishes
+
+    def test_keeps_known_cuisines_and_skips_the_rest(self):
+        logged = []
+        out = self.hand_dishes({"add_dishes": {"Biryani": ["Indian cuisine", "Nowhere cuisine"],
+                                               "Ghost dish": ["Nowhere cuisine"]}},
+                               {"Indian cuisine"}, log=logged.append)
+        self.assertEqual(out, {"Biryani": ["Indian cuisine"]})
+        self.assertEqual(len(logged), 3)
+
+    def test_no_hand_list(self):
+        self.assertEqual(self.hand_dishes({}, {"Indian cuisine"}), {})
+
+    def test_real_list_names_only_our_cuisines(self):
+        hand = read_json(os.path.join(ROOT, "data", "food_overrides.json"))
+        ids = {c["id"] for c in read_json(os.path.join(ROOT, "data", "cuisines.json"))["cuisines"]}
+        logged = []
+        out = self.hand_dishes(hand, ids, log=logged.append)
+        self.assertEqual(logged, [])
+        self.assertIn("Phở", out)

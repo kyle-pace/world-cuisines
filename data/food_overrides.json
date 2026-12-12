@@ -1,5 +1,5 @@
 {
-  "_about": "Hand fixes for dishes and ingredients. merge: an ingredient name as Wikipedia or Wikidata gives it -> the name to show (folds duplicates and scientific names). generic: ingredient names too broad to be useful on a map. drop_dishes: dish titles to leave out.",
+  "_about": "Hand fixes for dishes and ingredients. merge: an ingredient name as Wikipedia or Wikidata gives it -> the name to show (folds duplicates and scientific names). generic: ingredient names too broad to be useful on a map. drop_dishes: dish titles to leave out. add_dishes: English Wikipedia article title -> the cuisines (ids in data/cuisines.json) for a well-known dish that Wikidata doesn't tie to any of our cuisines, so it would otherwise be missing (biryani, pho).",
   "merge": {
     "Cymbopogon citratus": "Lemongrass",
     "Cymbopogon": "Lemongrass",
@@ -56,5 +56,123 @@
     "Sichuan pepper",
     "Soy sauce",
     "Sweet chili sauce"
-  ]
+  ],
+  "add_dishes": {
+    "Biryani": [
+      "Indian cuisine",
+      "Pakistani cuisine"
+    ],
+    "Phở": [
+      "Vietnamese cuisine"
+    ],
+    "Bánh mì": [
+      "Vietnamese cuisine"
+    ],
+    "Burrito": [
+      "Mexican cuisine"
+    ],
+    "Enchilada": [
+      "Mexican cuisine"
+    ],
+    "Taco": [
+      "Mexican cuisine"
+    ],
+    "Mole (sauce)": [
+      "Mexican cuisine"
+    ],
+    "Chicken tikka masala": [
+      "British cuisine"
+    ],
+    "Kimchi": [
+      "Korean cuisine"
+    ],
+    "Bulgogi": [
+      "Korean cuisine"
+    ],
+    "Falafel": [
+      "Egyptian cuisine",
+      "Levantine cuisine"
+    ],
+    "Samosa": [
+      "Indian cuisine"
+    ],
+    "Dal": [
+      "Indian cuisine"
+    ],
+    "Dosa (food)": [
+      "Indian cuisine"
+    ],
+    "Pierogi": [
+      "Polish cuisine"
+    ],
+    "Moussaka": [
+      "Greek cuisine"
+    ],
+    "Jollof rice": [
+      "Nigerian cuisine",
+      "Ghanaian cuisine",
+      "Senegalese cuisine"
+    ],
+    "Injera": [
+      "Ethiopian cuisine",
+      "Eritrean cuisine"
+    ],
+    "Tagine": [
+      "Moroccan cuisine"
+    ],
+    "Coq au vin": [
+      "French cuisine"
+    ],
+    "Croissant": [
+      "French cuisine"
+    ],
+    "Sauerbraten": [
+      "German cuisine"
+    ],
+    "Bratwurst": [
+      "German cuisine"
+    ],
+    "Currywurst": [
+      "German cuisine"
+    ],
+    "Black Forest gateau": [
+      "German cuisine"
+    ],
+    "Pretzel": [
+      "German cuisine"
+    ],
+    "Rouladen": [
+      "German cuisine"
+    ],
+    "Maultaschen": [
+      "Swabian cuisine"
+    ],
+    "Lebkuchen": [
+      "German cuisine"
+    ],
+    "Pupusa": [
+      "Salvadoran cuisine"
+    ],
+    "Ceviche": [
+      "Peruvian cuisine"
+    ],
+    "Poutine": [
+      "Canadian cuisine"
+    ],
+    "Philippine adobo": [
+      "Filipino cuisine"
+    ],
+    "Dim sum": [
+      "Cantonese cuisine"
+    ],
+    "Kebab": [
+      "Turkish cuisine"
+    ],
+    "Baklava": [
+      "Turkish cuisine"
+    ],
+    "Churro": [
+      "Spanish cuisine"
+    ]
+  }
 }
