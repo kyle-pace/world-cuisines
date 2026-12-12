@@ -9,6 +9,7 @@ on:
     paths:
       - "scripts/**"
       - "data/overrides.json"
+      - "data/food_overrides.json"
       - "content/**"
       - ".github/workflows/update-data.yml"
 
