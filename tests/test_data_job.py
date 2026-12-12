@@ -171,4 +171,4 @@ class HandDishes(unittest.TestCase):
         logged = []
         out = self.hand_dishes(hand, ids, log=logged.append)
         self.assertEqual(logged, [])
-        self.assertIn("Phở", out)
+        self.assertIn("Pho", out)

@@ -62,7 +62,7 @@
       "Indian cuisine",
       "Pakistani cuisine"
     ],
-    "Phở": [
+    "Pho": [
       "Vietnamese cuisine"
     ],
     "Bánh mì": [
@@ -141,10 +141,7 @@
     "Pretzel": [
       "German cuisine"
     ],
-    "Rouladen": [
-      "German cuisine"
-    ],
-    "Maultaschen": [
+    "Maultasche": [
       "Swabian cuisine"
     ],
     "Lebkuchen": [
@@ -158,9 +155,6 @@
     ],
     "Poutine": [
       "Canadian cuisine"
-    ],
-    "Philippine adobo": [
-      "Filipino cuisine"
     ],
     "Dim sum": [
       "Cantonese cuisine"
