@@ -289,6 +289,13 @@
 "Tomato sauce",
 "Cheese"
 ],
+"Baklava": [
+"Phyllo",
+"Nut (fruit)"
+],
+"Balao-balao": [
+"Krill"
+],
 "Banana bread": [
 "Banana",
 "Wheat",
@@ -430,6 +437,12 @@
 "Crayfish as food",
 "Rice"
 ],
+"Black Forest gateau": [
+"Cocoa powder",
+"Sour Cherry",
+"Kirsch",
+"Whipped cream"
+],
 "Black sesame roll": [
 "Sesame"
 ],
@@ -547,6 +560,12 @@
 "Menma",
 "Egg"
 ],
+"Bratwurst": [
+"Meat",
+"Pork",
+"Beef",
+"Veal"
+],
 "Brigadeiro": [
 "Condensed milk",
 "Butter",
@@ -633,10 +652,17 @@
 "Feta cheese",
 "Kashkaval"
 ],
+"Bulgogi": [
+"Beef"
+],
 "Buntil": [
 "Coconut",
 "Anchovy",
 "Coconut milk"
+],
+"Burrito": [
+"Flour tortilla",
+"Refried beans"
 ],
 "Busiate": [
 "Durum"
@@ -836,6 +862,14 @@
 "Olive oil",
 "Vinegar",
 "Saveur"
+],
+"Ceviche": [
+"Fish (food)",
+"Key lime",
+"Lemon",
+"Onion",
+"Chili pepper",
+"Cilantro"
 ],
 "Cha siu bao": [
 "Pork"
@@ -1133,6 +1167,13 @@
 "Conti roll": [
 "Food preservation"
 ],
+"Coq au vin": [
+"Chicken (food)",
+"Wine",
+"Lardon",
+"Edible mushroom",
+"Garlic"
+],
 "Coto makassar": [
 "Beef",
 "Broth",
@@ -1191,6 +1232,11 @@
 "Béchamel sauce",
 "Brown sauce"
 ],
+"Croissant": [
+"Baker's yeast",
+"Dough",
+"Butter"
+],
 "Croquembouche": [
 "Profiteroles",
 "Caramel"
@@ -1243,6 +1289,10 @@
 "Japanese curry",
 "Bread crumbs"
 ],
+"Currywurst": [
+"Sausage",
+"Curry ketchup"
+],
 "Dadiah": [
 "Milk"
 ],
@@ -1261,6 +1311,11 @@
 ],
 "Dak-galbi": [
 "Chicken as food"
+],
+"Dal": [
+"Lentil",
+"Pea",
+"Bean"
 ],
 "Dal dhokli": [
 "Dal"
@@ -1361,6 +1416,10 @@
 "Béchamel",
 "Rice",
 "Cheese"
+],
+"Dosa (food)": [
+"Rice",
+"Black gram"
 ],
 "Doujiang": [
 "Soybean"
@@ -1463,6 +1522,11 @@
 "Sugar",
 "Water"
 ],
+"Enchilada": [
+"Tortilla",
+"Chili pepper",
+"Meat"
+],
 "English muffin": [
 "Wheat flour",
 "Baker's yeast"
@@ -1491,6 +1555,10 @@
 "Evil jungle prince": [
 "Tofu",
 "Chicken as food"
+],
+"Falafel": [
+"Vicia faba",
+"Chickpea"
 ],
 "Falooda": [
 "Rose syrup",
@@ -1995,6 +2063,15 @@
 "Imitation shark fin soup": [
 "Shark meat"
 ],
+"Injera": [
+"Teff",
+"Wheat",
+"Barley",
+"Millet",
+"Sorghum",
+"Maize",
+"Rice"
+],
 "Iris (pastry)": [
 "Ricotta"
 ],
@@ -2080,6 +2157,10 @@
 ],
 "Jokbal": [
 "Pig's trotter"
+],
+"Jollof rice": [
+"Tomato paste",
+"Chili peppers"
 ],
 "Jésuite": [
 "Frangipane",
@@ -2215,6 +2296,9 @@
 "Ghee",
 "Jaggery"
 ],
+"Kebab": [
+"Meat"
+],
 "Kemplang": [
 "Wahoo",
 "Spanish mackerel",
@@ -2292,6 +2376,10 @@
 "Broth",
 "Pudding",
 "Buckwheat"
+],
+"Kimchi": [
+"Napa cabbage",
+"Korean radish"
 ],
 "Kiâm-piánn": [
 "Flour",
@@ -2534,6 +2622,19 @@
 ],
 "Lebanon bologna": [
 "Beef"
+],
+"Lebkuchen": [
+"Honey",
+"Aniseed",
+"Coriander",
+"Clove",
+"Ginger",
+"Cardamom",
+"Allspice",
+"Almond",
+"Hazelnut",
+"Walnut",
+"Candied fruit"
 ],
 "Lecsó": [
 "Paprika",
@@ -2915,6 +3016,11 @@
 "Black-eyed bean",
 "Onion"
 ],
+"Mole (sauce)": [
+"Chili pepper",
+"Spice",
+"Nut (food)"
+],
 "Mont Blanc (dessert)": [
 "Chestnut",
 "Whipped cream"
@@ -2922,6 +3028,11 @@
 "Moon Pie": [
 "Graham cracker",
 "Marshmallow"
+],
+"Moussaka": [
+"Aubergine",
+"Potato",
+"Ground meat"
 ],
 "Mozzarella sticks": [
 "Mozzarella",
@@ -3572,6 +3683,11 @@
 "Crangon crangon",
 "Nutmeg"
 ],
+"Poutine": [
+"French fries",
+"Gravy",
+"Cheese curd"
+],
 "Pozharsky cutlet": [
 "Chicken (food)",
 "Veal",
@@ -3614,6 +3730,10 @@
 "Nutmeg",
 "Clove",
 "Allspice"
+],
+"Pupusa": [
+"Maize flour",
+"Rice flour"
 ],
 "Pyongyang Raengmyon": [
 "Noodle",
