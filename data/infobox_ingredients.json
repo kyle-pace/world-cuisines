@@ -2848,6 +2848,13 @@
 "Milk",
 "Spice"
 ],
+"Maultasche": [
+"Ground meat",
+"Smoked meat",
+"Spinach",
+"Bread crumbs",
+"Onion"
+],
 "Mbesses": [
 "Semolina",
 "Butter",
@@ -3492,6 +3499,12 @@
 "Carolina Reaper",
 "Tomato",
 "Ginger"
+],
+"Pho": [
+"Rice noodles",
+"Bone broth",
+"Beef",
+"Chicken (food)"
 ],
 "Piadina romagnola": [
 "Lard",

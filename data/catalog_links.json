@@ -327,6 +327,11 @@
    "name": "Sausage",
    "recipes": 611
   },
+  "Bone broth": {
+   "id": "broth",
+   "name": "Broth & stock",
+   "recipes": 846
+  },
   "Boston butt": {
    "id": "pork-shoulder",
    "name": "Pork shoulder or butt",
