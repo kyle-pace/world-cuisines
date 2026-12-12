@@ -60,6 +60,23 @@ def title_of(url):
     return urllib.parse.unquote(url.rsplit("/wiki/", 1)[1]).replace("_", " ")
 
 
+def hand_dishes(hand, cuisine_ids, log=print):
+    """The hand list of well-known dishes Wikidata doesn't tie to our cuisines (add_dishes in
+    data/food_overrides.json): article title -> cuisine ids. A cuisine id we don't have is
+    logged and left out; a dish left with no cuisine is skipped."""
+    out = {}
+    for title, cs in (hand.get("add_dishes") or {}).items():
+        keep = [c for c in cs if c in cuisine_ids]
+        for c in cs:
+            if c not in cuisine_ids:
+                log(f"  add_dishes: {title!r} names an unknown cuisine {c!r}")
+        if keep:
+            out[title] = keep
+        else:
+            log(f"  add_dishes: skipped {title!r}, no known cuisine")
+    return out
+
+
 def main():
     cuisines = json.load(open(P("data/cuisines.json")))["cuisines"]
     hand = {}
@@ -99,6 +116,36 @@ def main():
                 raw_ings[iq] = title_of(r["ingArticle"]["value"])
                 d["ings"].add(iq)
         print(f"  {min(i + 120, len(qids))}/{len(qids)} cuisines: {len(dishes)} dishes", flush=True)
+
+    # Well-known dishes Wikidata doesn't tie to one of our cuisines (biryani, pho): looked up
+    # by their English article, with the cuisines from the hand list
+    extra = hand_dishes(hand, {c["id"] for c in cuisines})
+    titles = sorted(extra)
+    for i in range(0, len(titles), 60):
+        names = " ".join(json.dumps(t, ensure_ascii=False) + "@en" for t in titles[i:i + 60])
+        rows = run("""SELECT ?dish ?article ?name ?ing ?ingArticle WHERE {
+          VALUES ?name { %s }
+          ?article schema:name ?name ; schema:about ?dish ; schema:isPartOf <https://en.wikipedia.org/> .
+          OPTIONAL {
+            ?dish wdt:P186|wdt:P527 ?ing .
+            ?ingArticle schema:about ?ing ; schema:isPartOf <https://en.wikipedia.org/> .
+          } }""" % names)
+        found = set()
+        for r in rows:
+            dq = r["dish"]["value"].rsplit("/", 1)[1]
+            title = r["name"]["value"]
+            found.add(title)
+            d = dishes.setdefault(dq, {"qid": dq, "title": title_of(r["article"]["value"]),
+                                       "cuisines": set(), "ings": set()})
+            d["cuisines"].update(extra[title])
+            if "ing" in r:
+                iq = r["ing"]["value"].rsplit("/", 1)[1]
+                raw_ings[iq] = title_of(r["ingArticle"]["value"])
+                d["ings"].add(iq)
+        for t in titles[i:i + 60]:
+            if t not in found:
+                print(f"  add_dishes: no English article found for {t!r}")
+    print(f"  hand list: {len(extra)} dishes, {len(dishes)} in all", flush=True)
 
     # Everyday English names for ingredients (Wikidata labels), since many articles
     # are titled by scientific name ("Cymbopogon citratus" is lemongrass)

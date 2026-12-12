@@ -49,6 +49,10 @@ When the automatic match puts something in the wrong place, fix it in `data/over
 - `iso`: force a cuisine's country (ISO 3166 alpha-3).
 - `regions`: hand-pick the states or provinces for a regional cuisine's shape, as `COUNTRY:Name` (for example `"Lanna cuisine": ["THA:Chiang Mai", ...]`). An empty list means no shape.
 
+## Dishes Wikidata misses
+
+Dishes come from Wikidata items whose "cuisine" is one of ours. Some of the best-known dishes (biryani, pho, falafel, jollof rice, currywurst) have no such link, so they would be missing. `add_dishes` in `data/food_overrides.json` names them by English Wikipedia title, with the cuisines they belong to; `scripts/fetch_dishes.py` looks each one up and adds it with its ingredients, and logs any title it can't find or cuisine it doesn't know. Tested in `tests/test_data_job.py`.
+
 ## Recipes for ingredients
 
 Each ingredient is linked to [KitchenCatalog](https://github.com/kyle-pace/kitchen-catalog), the grocery list finDish, Henwood and Seattle Grocery Deals share, so an ingredient page can say "143 recipes with palm sugar" and link to [finDish](https://kylepace.dev/recipe-search/) with that ingredient picked. `scripts/link_catalog.mjs` runs in the weekly update:
